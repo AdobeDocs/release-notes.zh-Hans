@@ -4,7 +4,7 @@ product: experience cloud
 user-guide-title: Adobe Experience Cloud 发行说明
 breadcrumb-title: 中央发行说明
 user-guide-description: 了解 Adobe Experience Cloud 和 Experience Platform 中的新增功能、问题修复和重要注意事项。
-user-guide-url: https://www.adobe.com
+user-guide-url: https://www.adobe.com/cn
 color: red
 source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
