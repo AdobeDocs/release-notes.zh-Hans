@@ -6,9 +6,9 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
+source-git-commit: 716d7ce73b9cf58e700d361d198ca14abb88fdbe
 workflow-type: tm+mt
-source-wordcount: '42820'
+source-wordcount: '39537'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央发行说明 — 2026年12月 {#top}
@@ -24,9 +24,11 @@ ht-degree: 10%
 
 ## 事件 {#events}
 
-| 应用程序 | 活动 | 描述 | 日期 | 注册 |
-| ---------- | ---------- | ---------- | ---------- | ---------- |
-| [!DNL Adobe Experience Platform], [!DNL Real-Time CDP], [!DNL Adobe Journey Optimizer] | _Experience League LIVE_ | 更快扩展，灵活改进：满足Adobe Experience Platform增长信用的要求。 | 12月2日太平洋时间上午8:30 | [注册](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} |
+| 活动 | 描述 | 位置 |
+| ---------- | ---------- | ---------- |
+| _即将举行的活动_ | 查找您要参加的即将到来的活动。 | [浏览](https://experienceleague.adobe.com/zh-hans/events#sortCriteria=%40el_event_start_time%20ascending&f-el_contenttype=Event%7CUpcoming%20Event){target="_blank"} |
+| _按需事件_ | 查看您可能已错过的先前事件。 | [浏览](https://experienceleague.adobe.com/zh-hans/events#sortCriteria=date%20descending&f-el_contenttype=Event%7COn%20Demand%20Event){target="_blank"} |
+| _Adobe Summit 2027_ | 3月23日 — 25日：与营销人员、创意人员和技术人员一起参加为期三天的主题演讲、实践实验室和分组会议，讨论如何在Adobe Experience Cloud中构建AI支持的客户体验。 | [注册](https://summit.adobe.com/na/){target="_blank"} |
 
 要查找并注册活动，请访问[Experience League活动](https://experienceleague.adobe.com/zh-hans/events)。
 
@@ -118,24 +120,19 @@ ht-degree: 10%
 
 | 应用程序 | 更新 | 描述 | 更新 |
 | ------- | ------- | ------- | ------- |
+| [!DNL Coworker] | **集成** | [启用您的第一个同事集成](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/customizations/integrations/enable-your-first-integration){target="_blank"} — 了解如何逐步激活连接器，并查看它解锁的新问题和操作。 | 2026年11月19日 |
+| [!DNL Coworker] | **项目** | [同事项目概述](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/projects/overview){target="_blank"} — 获取[!DNL Coworker]中项目的概述。 | 2026年11月17 |
+| [!DNL Experience Manager] | **资源来源** | [设置Adobe资源获取门户](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/brand-visibility/set-up-asset-sourcing-portal){target="_blank"} — 了解如何使用[!DNL Coworker]配置资源获取门户，映射自定义[!DNL Experience Manager]元数据字段，加入具有范围门户访问权限的外部供应商，以及通过自动元数据同步将供应商资源摄取到[!DNL AEM Assets]。 | 2026年11月17 |
+| [!DNL Coworker] | **AI平台** | [AI平台中的同事](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-agentic-tools/using/tools/mcp-servers#connect-to-your-ai-platform){target="_blank"} — 了解如何在AI平台中使用[!DNL Coworker]以及如何将您的AI平台连接到[!DNL Coworker]。 | 2026年11月16日 |
+| [!DNL Coworker] | **受众** | [从创意到同事的激活就绪受众](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker){target="_blank"} — 了解如何将纯语言请求转化为有针对性的营销受众，回答澄清问题以优化该请求，并让[!DNL Coworker]直接在平台中创建该请求，以便跨目标激活。 | 2026年11月12日 |
+| [!DNL Coworker] | **管理** | [审核同事事件](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/administration/audit){target="_blank"} — 了解管理员如何使用“审核”功能来查看[!DNL Coworker]在整个组织内执行的操作、跟踪意外行为以及共享由Adobe支持运行的确切工具。 | 2026年11月10日 |
+| [!DNL Coworker] | **管理** | [管理同事用户](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/administration/access-control){target="_blank"} — 了解如何管理[!DNL Coworker]用户并控制其访问权限。 | 2026年11月9日 |
 | [!DNL Coworker] | **历程** | [与同事一起加速客户历程编排](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/journeys/accelerate-personalized-customer-engagement){target="_blank"} — 了解[!DNL Coworker]如何通过识别访客受众、在[!DNL Journey Optimizer]中创建历程以及准备促销消息，将营销目标转化为个性化参与历程。 | 2026年11月5日 |
 | [!DNL Coworker] | **受众** | [为什么我的受众规模会增加或减少？](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/audiences/why-your-audience-size-changed){target="_blank"}  — 了解如何在[!DNL Coworker]中使用纯语言提示来调查意外的受众规模更改，使用因果分析将其与操作数据连接并排除配置更改。 | 2026年11月5日 |
 | [!DNL Coworker] | **历程** | [使用辅助进程比较历程版本](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/journeys/journey-version-comparison){target="_blank"} — 了解如何将[!DNL Journey Optimizer]历程的版本与活动、分支和历程属性的可视化比较和详细更改摘要进行比较。 | 2026年11月4 |
 | [!DNL Coworker] | **AI平台** | 用于AI平台的[[!DNL Adobe CX Enterprise Coworker] &#x200B;](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/ai-platforms){target="_blank"} — 了解如何在Microsoft 365 Copilot、ChatGPT、Claude和其他AI平台中使用[!DNL Coworker]，包括先决条件、设置步骤、示例提示和已知限制。 | 2026年11月4 |
 | [!DNL Coworker] | **历程** | [使用同事模拟历程](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/journeys/simulate-journey-using-coworker){target="_blank"} — 了解如何在发布之前模拟[!DNL Journey Optimizer]历程以测试路径、接收校样消息和查看路径覆盖率。 | 2026年11月3日 |
 | [!DNL Coworker] | **工作流** | [同事聊天工作流](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows){target="_blank"} — 现在列出了检查[!DNL Experience Manager]工作流和探索Dispatcher见解的技能，以及清单分发、清单运行状况、谱系和重复检测的新受众技能。 | 2026年11月2 |
-| [!DNL Coworker] | **开始使用** | [开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"} — 重写以匹配当前界面，包括帐户菜单、导航边栏、**项目**、**体验上下文**，以及如何选择组织和沙盒。 | 2026年10月26日 |
-| [!DNL Coworker] | **历程** | [从图像创建历程](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/journeys/create-journey-from-image){target="_blank"} — 查看[!DNL Coworker]如何在[!DNL Journey Optimizer]中将流程图图像（如营销团队的幻灯片）转换为准备编辑的历程。 | 2026年10月23日 |
-| [!DNL Experience Manager] | **登陆页面** | [与同事一起创建和优化AEM登陆页面](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/brand-visibility/create-and-refine-aem-landing-page){target="_blank"} — 了解如何使用现有[!DNL Experience Manager]页面作为模板、应用营销活动内容和SEO元数据以及在通用编辑器中优化图像和副本，将营销活动简介转换为草稿登陆页面。 | 2026年10月23日 |
-| [!DNL Coworker] | **警报** | [客户与Experience Platform和同事的警报](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/alerts/customer-alerts){target="_blank"} — 了解同事如何为[!DNL Experience Platform]管理员提供有关警报严重性、状态、顶级警报类型和受严重警报影响最大的对象的对话摘要，以及如何管理订阅。 | 2026年10月16日 |
-| [!DNL Coworker] | **数据分析** | [通过同事、AEM和CJA加速数据洞察](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/data-insights/accelerate-data-insights){target="_blank"} — 了解[!DNL Coworker]如何连接[!DNL Experience Manager]、[!DNL Experience Platform]、Web SDK和[!DNL Customer Journey Analytics]来计划和实施实施，以便网站参与数据随时可供分析。 | 2026年10月14 |
-| [!DNL Coworker] | **Experience League LIVE** | [同事已解锁](https://www.youtube.com/live/hrNuDVQFtLA){target="_blank"}：同事中的受众和历程B2C功能 | 2026年10月8 |
-| [!DNL Coworker] | **营销活动** | [与同事一起计划数字营销活动启动](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflow-and-planning/plan-digital-campaign-launch){target="_blank"} — 了解如何通过一次聊天中构建受众、历程、内容和登陆页面来计划和启动B2C营销活动。 | 2026年10月8 |
-| [!DNL Adobe Target] | **优化** | [加速使用同事、AEM和Target的试验](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/optimization/accelerate-experimentation){target="_blank"} — 查看跨产品工作流程，该流程会在WKND Magazine页面上创建一个试验，让同事协调实现目标所需的Adobe功能。 | 2026年10月8 |
-| [!DNL Coworker] | **技能** | [使用数据验证技能验证数据集质量](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/data-insights/validate-dataset-quality-for-cja){target="_blank"} — 了解数据验证技能如何在构建功能板和历程之前检查Customer Journey Analytics数据集的架构、标识和字段质量问题。 | 2026年10月8 |
-| [!DNL Coworker] | **技能** | [管理和迭代技能](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/customizations/skills/manage-and-iterate-on-skills){target="_blank"} — 了解如何编辑、通过基线比较进行评估以及随时间推移删除技能。 | 2026年10月8 |
-| [!DNL Coworker] | **集成** | [了解同事中的集成](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/customizations/integrations/understanding-integrations-in-coworker){target="_blank"} — 获取同事中的集成导览，包括它们是什么、为什么要使用集成以及如何使用界面。 | 2026年10月8 |
-| [!DNL Coworker] | **插件** | [管理您组织的插件](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/customizations/plugins/manage-plugins-for-your-org){target="_blank"} — 了解管理员如何使用批准的插件扩展同事聊天，并管理对技能和关联工具的访问。 | 2026年10月8 |
 
 [回到顶部](#top)
 
@@ -156,11 +153,7 @@ ht-degree: 10%
 | 发布日期 | 应用程序 | 名称 | 类型 | 描述 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
 | 2026年12月 | [!DNL Experience Platform], [!DNL Real-Time CDP], [!DNL Journey Optimizer] | [[!DNL Experience League LIVE]：使用Adobe Experience Platform增长积分更快地进行扩展，灵活地发展](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} | 活动 | 了解[!DNL Experience Platform]增长积分，这是根据您的需求变化为您的[!DNL Real-Time CDP]或[!DNL Journey Optimizer]投资添加容量的灵活方法。 12月2日太平洋时间上午8:30上线。 |
-| 2026 年 10 月 | [!DNL Experience Platform] | [AI Assistant安全概述](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/ai-assistant/security-overview){target="_blank"} | 视频 | 根据Adobe的AI Assistant安全情况说明书，大致了解Adobe Experience Platform中AI Assistant背后的安全功能。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [监控和解决增长信用超额](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/license-usage/growth-credits/monitor-and-address-growth-credit-overage){target="_blank"} | 教程 | 了解如何在Adobe Experience Platform中监控增长信用使用情况，并在过度使用影响您的帐户之前解决过度使用问题。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [计划流容量](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/license-usage/growth-credits/schedule-streaming-capacity){target="_blank"} | 视频 | 了解如何在重大业务事件之前安排额外的流容量，以便Experience Platform在流量激增期间保持实时服务平稳运行。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [增长积分](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/license-usage/growth-credits/what-are-growth-credits){target="_blank"} | 视频 | 了解增长积分是什么，以及它们如何帮助Adobe Experience Platform客户在超出合同限制的情况下管理使用情况。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [管理批次受众容量](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/license-usage/growth-credits/manage-batch-audience-capacity){target="_blank"} | 视频 | 了解如何使用增长点数来添加批量受众评估容量，以便Experience Platform能够满足营销团队的需求。 |
+| 2026 年 11 月 | [!DNL Experience Platform] | [生成受众](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/audiences/audience-builder/create-audiences){target="_blank"} | 视频 | 了解如何在[!DNL Experience Platform]中定义受众并使用批次和流式评估（针对当前受众界面更新）。 |
 
 <!-- 
 #### New [!DNL Experience Platform] support knowledge base articles{#kb-aep}
@@ -182,7 +175,9 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 8 月 | [了解您的受众及其激活位置](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-agentic-tools/using/in-action/query-audiences){target="_blank"} | 文章 | 了解如何使用通过CX [!DNL Coworker]网关连接到Real-Time CDP的AI客户端来评估受众运行状况、发现激活差距并为您的区段获取战略建议，而无需导航多个平台屏幕。 |
+| 2026年12月 | [导入帐户受众](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/audiences/audience-builder/import-account-audiences){target="_blank"} | 视频 | 了解如何将外部帐户列表作为帐户受众导入到[!DNL Real-Time CDP B2B Edition]中，将其激活到目标，以及从其他受众中排除这些帐户。 |
+| 2026年12月 | [配置ZoomInfo目标](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/destinations/configure-the-zoominfo-destination){target="_blank"} | 视频 | 了解如何在[!DNL Experience Platform]中设置ZoomInfo目标并将帐户受众发送到ZoomInfo，包括连接、映射字段和检查帐户是否匹配。 |
+| 2026 年 11 月 | [Adobe清洁草图技术如何解锁隐私优先的数据协作](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/tutorials/collaboration/rtcdp-collaboration-clean-sketches-overview){target="_blank"} | 视频 | 了解为什么创建了Adobe干净草图技术、它解锁的用例、它的工作方式及其关键隐私区分因素。 |
 
 **更多帮助**
 
@@ -212,17 +207,21 @@ New articles and updates to existing articles for [!DNL Analytics].
 
 有关新功能和修复，请参阅[[!DNL Customer Journey Analytics] 发行说明](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/releases/latest?lang=en#releases){target="_blank"}。
 
-#### [!DNL Customer Journey Analytics] 的新教程
+查找Customer Journey Analytics的[视频教程](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/overview)。
 
-[!DNL Customer Journey Analytics] 新发布的教程。
+<!-- 
+#### New [!DNL Customer Journey Analytics] tutorials
 
-| 发布日期 | 名称 | 类型 | 描述 |
+New tutorials published for [!DNL Customer Journey Analytics].
+
+| Published | Name | Type | Description |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 9 月 | [在Analysis Workspace项目中将区段用作维度](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | 视频 | 了解如何在Analysis Workspace项目中将区段用作维度时比较和可视化区段。 |
-| 2026 年 9 月 | [创建快速区段](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | 视频 | 了解如何直接在您的项目中创建快速区段，以根据简单标准分段组件数据并立即查看结果。 |
-| 2026 年 9 月 | [区段概述](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | 视频 | 了解Customer Journey Analytics中区段生成器的关键组件。 |
-| 2026 年 9 月 | [浏览自由格式表中的行和列设置](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | 视频 | 了解Analysis Workspace中自由格式表中的设置，以及它们如何影响进入这些表的数据。 |
-| 2026 年 9 月 | [在Analysis Workspace中使用日期范围和比较](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | 视频 | 了解如何在项目中使用日期范围比较来分析性能。 |
+| September 2026 | [Use segments as dimensions in Analysis Workspace projects](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | Video | Learn how to compare and visualize segments when used as dimensions in Analysis Workspace projects. |
+| September 2026 | [Create a quick segment](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | Video | Learn how to create quick segments directly in your projects to segment component data on simple criteria and see results immediately. |
+| September 2026 | [Segments overview](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | Video | Learn about the key components of Segment Builder in Customer Journey Analytics. |
+| September 2026 | [Explore row and column settings in freeform tables](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | Video | Learn about the settings in freeform tables in Analysis Workspace and how they affect the data coming into those tables. |
+| September 2026 | [Use date ranges and comparisons in Analysis Workspace](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | Video | Learn how to use date range comparisons in your project to analyze performance. | 
+-->
 
 <!--
 #### New [!DNL Customer Journey Analytics] support knowledge base{#kb-cja}
@@ -254,24 +253,15 @@ Experience Manager as a Cloud Service的最新视频教程和支持文章。
 
 | 发布日期 | 应用程序 | 名称 | 格式 | 描述 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
+| 2026年12月 | [!DNL AEM Forms] | [使用地址建议和映射增强文本输入核心组件](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/address-auto-complete/introduction){target="_blank"} | 代码示例 | 了解如何使用实时地址建议和交互式地图来增强AEM Forms文本输入核心组件，以便用户能够直观地选择地址并确认其位置。 |
+| 2026 年 11 月 | [!DNL AEM Sites] | [AEM Edge功能概述](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/edge-functions/overview#what-are-aem-edge-functions){target="_blank"} | 视频 | 了解AEM Edge功能的价值，查看该功能的演示，并查找教程以开始使用。 |
+| 2026 年 11 月 | [!DNL AEM Sites] | [使用CDN级别的OIDC身份验证限制页面访问](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/sites/edge-delivery-services/authentication/cdn-oidc-authentication){target="_blank"} | 教程 | 了解如何使用Google作为示例身份提供程序，通过CDN级别的OpenID Connect (OIDC)身份验证限制对Edge Delivery Services站点部分的访问。 |
+| 2026 年 11 月 | [!DNL AEM Forms] | [使用自定义AEM组件显示生成的PDF](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/embed-pdf-component/introduction){target="_blank"} | 代码示例 | 了解如何创建可重复使用的AEM Embed PDF组件，该组件会调用AEM Forms文档生成服务并使用Adobe PDF Embed API显示生成的PDF。 |
+| 2026 年 11 月 | [!DNL AEM Assets] | [使品牌感知元数据正常工作](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#apply-brand-aware-metadata-to-assets){target="_blank"} | 视频 | 了解如何为品牌感知元数据编写更好的提示，以及如何在您的资源中应用和使用这些元数据。 |
+| 2026 年 11 月 | [!DNL AEM Forms] | [在Node.js应用程序中使用Headless自适应表单](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/aem-headless-forms/introduction){target="_blank"} | 代码示例 | 了解如何在Node.js应用程序中以Headless方式使用自适应表单。 |
+| 2026 年 11 月 | [!DNL AEM Assets] | 在Assets视图中[批量导入](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/authoring/bulk-import){target="_blank"} | 视频 | 了解如何在AEM Assets Assets视图中批量导入资源。 |
 | 2026 年 11 月 | [!DNL AEM Assets] | [处理轮廓](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/authoring/processing-profiles){target="_blank"} | 视频 | 了解如何在AEM Assets中处理用户档案。 |
 | 2026 年 11 月 | [!DNL AEM Assets] | [设置和配置品牌感知元数据](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#set-up-and-configure-brand-aware-metadata){target="_blank"} | 视频 | 了解如何在AEM Assets中设置和配置品牌感知元数据。 |
-| 2026 年 10 月 | [!DNL AEM Sites] | [Adobe LLM应用概述](https://experienceleague.adobe.com/zh-hans/docs/llm-apps/using/overview){target="_blank"} | 视频 | 了解什么是Adobe LLM应用程序以及它可以为您的品牌做什么。 |
-| 2026 年 10 月 | [!DNL AEM Forms] | [创建通用映射组件以显示按状态提交的表单](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/generic-map-component/introduction){target="_blank"} | 代码示例 | 了解如何在AEM Sites中构建通用的交互式USA映射组件，该组件可按状态显示表单提交。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [通过OpenTelemetry的可观察性概述](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem){target="_blank"} | 文章 | 了解AEM as a Cloud Service中通过OpenTelemetry实现什么可观察性，以及为何使用、何时使用以及如何使用。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [配置OpenTelemetry以深入了解AEM应用程序](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/configure-opentelemetry){target="_blank"} | 教程 | 了解如何在AEM as a Cloud Service中设置OpenTelemetry，包括YAML配置文件、Cloud Manager密钥、配置管道和验证。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [管理权限](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/governance/permissions-management){target="_blank"} | 视频 | 了解如何在AEM Assets Assets视图中管理权限和访问权限。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [管理对AEM Assets的访问](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/governance/grant-access){target="_blank"} | 视频 | 了解如何授予和管理AEM Assets的访问权限。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [Assets视图中的智能标记和分类管理](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/metadata/tagging-and-taxonomy){target="_blank"} | 视频 | 了解智能标记、如何阻止不需要的智能标记，以及如何在AEM Assets Assets视图中管理和使用标记分类。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [品牌感知元数据](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/metadata/brand-aware-metadata){target="_blank"} | 视频 | 了解AEM Assets提示编辑器如何通过AI生成的品牌感知元数据自动增强您的资源。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Forms] | [使用Co-worker创建带有自适应表单的AEM Sites联系页面](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/aem-forms-coworker/using-coworker-with-aem-forms){target="_blank"} | 文章 | 了解如何使用同事构建一个嵌入了自适应表单的AEM Sites联系我们页面，该页面包括一个自动填充城市和州的邮政编码查找功能和一个在Azure Storage中存储数据的提交流程。 |
-| 2026 年 10 月 | [!DNL AEM Sites] | [使用CX Enterprise Coworker创作AEM Sites页面](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/brand-visibility/author-web-pages){target="_blank"} | 视频 | 了解CX Enterprise Coworker如何帮助您在AEM Sites页面上创作新体验，包括使用可视化内容片段创建主页促销活动。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [与同事一起在AEM Assets中载入您的品牌](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/brand-visibility/onboard-aem-assets){target="_blank"} | 视频 | 了解如何使用同事在AEM Assets中设置和配置DAM。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | Assets视图中的[元数据表单](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/metadata/metadata-schemas-and-forms){target="_blank"} | 视频 | 了解如何在AEM Assets Assets视图中配置和使用元数据表单。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [使用资源视图](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/overview#browse-search-and-download-assets-in-the-assets-view){target="_blank"} | 视频 | 了解在AEM Assets Assets视图中浏览、搜索和下载资源的基础知识。 |
-| 2026 年 10 月 | [!DNL AEM Forms] | 使用Microsoft Entra [安全AEM Forms门户](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/cloud-service/forms/aem-with-entra-id/secure-forms-portal-wth-entra){target="_blank"} | 教程 | 了解如何使用AEM Forms Entra ID保护Microsoft Portal的安全。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [AEM Assets Assets视图中的Dynamic Media](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/asset-distribution/dynamic-media){target="_blank"} | 视频 | 了解如何在AEM Assets Assets视图中查看Dynamic Media演绎版。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [Assets查看报表和分析](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-learn/assets/governance/insights){target="_blank"} | 视频 | 了解如何使用AEM Assets Assets视图中的分析和报表来了解资源使用情况。 |
 
 #### 新的 [!DNL Experience Manager] 支持知识库{#kb-aem}
 
@@ -829,15 +819,7 @@ Experience League 上的 [!DNL Adobe Commerce] 新教程。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [导览：浏览商店配置和系统菜单](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/admin/store-configuration-and-system-menu){target="_blank"} | 视频 | 浏览Adobe Commerce中的商店配置和系统菜单，其中涵盖产品网格、筛选、保存的视图和商店范围的设置。 |
-| 2026 年 10 月 | [演示：管理客户](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/customers/customer-groups){target="_blank"} | 视频 | 了解Adobe Commerce中的客户组如何允许您针对特定类型的客户定制定价、税则、类别可见性和私有销售。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent概述](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video){target="_blank"} | 视频 | 了解Adobe Commerce Developer Agent如何在不人工编码的情况下，将纯英语请求转换为已部署、经过测试的店面功能（从创意到实时测试）。 |
-| 2026 年 9 月 | [Adobe Commerce开发人员代理Blueprint和开发阶段](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-blueprint-and-develop-stages-technical-video){target="_blank"} | 视频 | 了解开发人员代理如何将纯英文购物车限制规则转换为已批准的Blueprint，然后生成并自验证有效的webhook代码。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent连接集成](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-connect-integrations-technical-video){target="_blank"} | 视频 | 了解在启用该功能之前，如何将开发人员代理生成的代码连接到App Builder、您的Adobe Commerce实例和GitHub。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent配置和测试](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-configure-and-test-technical-video){target="_blank"} | 视频 | 了解如何配置购物车限制规则的业务设置，并在店面中测试该设置，而无需更改或重新部署代码。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent部署、关联和安装](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-deploy-associate-and-install-technical-video){target="_blank"} | 视频 | 了解如何部署开发人员代理的应用程序，然后在Adobe Commerce管理员中关联并安装该应用程序以激活新的webhook功能。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent迁移现有代码](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-migrate-existing-code-technical-video){target="_blank"} | 视频 | 了解如何使用迁移评估工具扫描旧版模块，然后让开发人员代理将其重建为经过测试的App Builder扩展。 |
-| 2026 年 9 月 | [Adobe Commerce开发人员代理结论](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-conclusion-technical-video){target="_blank"} | 视频 | Commerce Developer Agent演练的总结，通过要求或旧版扩展来实现无需手动编码且经过测试的有效商店功能。 |
+| 2026 年 11 月 | [了解如何将GraphQL与Adobe Commerce结合使用](https://experienceleague.adobe.com/zh-hans/docs/commerce-learn/tutorials/apis-and-integration/graphql-rest/intro-graphql){target="_blank"} | 教程 | 了解如何将GraphQL与Adobe Commerce结合使用，从连接到商店和进行简单的未经身份验证的调用到使用客户身份验证检索客户信息。 |
 
 #### 新的 [!DNL Commerce] 支持知识库{#kb-commerce}
 
@@ -856,10 +838,6 @@ Adobe Commerce 的新文章和现有文章的更新。
 #### [!DNL Target] 的新教程
 
 访问 [!DNL Adobe Target] [教程](https://experienceleague.adobe.com/zh-hans/docs/target-learn/tutorials/overview)获取最新内容。
-
-| 发布日期 | 名称 | 类型 | 描述 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [基于配置文件属性的推荐](https://experienceleague.adobe.com/zh-hans/docs/target-learn/tutorials/recommendations/most-viewed-by-profile-attribute){target="_blank"} | 视频 | 了解如何使用Adobe Target的“查看次数最多”配置文件属性功能来提供本地化的、特定于区段的推荐，而不是一个放之四海而皆准的人气列表。 |
 
 ### [!DNL Adobe Campaign]视频和支持文章 {#tutorials-campaign}
 
@@ -896,13 +874,14 @@ Adobe Commerce 的新文章和现有文章的更新。
 
 | 发布日期 | 应用程序 | 名称 | 类型 | 描述 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [使用渠道优化来联系他们参与的客户](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/use-channel-optimization){target="_blank"} | 视频 | 了解如何使用操作组将电子邮件、推送和短信结合起来，然后通过手动优先级、客户偏好或 AI 参与度分数来优化渠道选择。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [使用自然语言创建历程条件](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/create-journey-conditions-using-natural-language){target="_blank"} | 视频 | 了解[!DNL Journey Optimizer] AI如何在不编写表达式语言的情况下将纯英语提示转换为历程条件。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [探索忠诚度挑战的配置选项](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/loyalty/set-up-loyality/explore-the-configuration-options-for-loyalty-challenges){target="_blank"} | 视频 | 探索支持忠诚度挑战的配置选项，包括全局设置、报告、奖励、事件映射、产品清单和排除项。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [设置Android的实时更新](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/channels/live-activities/android-live-updates){target="_blank"} | 视频 | 了解如何在Journey Optimizer中配置Android实时更新渠道，以通过营销活动和API提供实时、永久的客户体验。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [设置忠诚度数据摄取：连接并映射忠诚度数据](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/connect-and-map-loyalty-data){target="_blank"} | 视频 | 了解如何创建HTTP API连接和数据流，然后将传入的忠诚度用户档案和事件字段映射到您在Journey Optimizer Loyalty中的数据集。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [设置忠诚度数据摄取：验证忠诚度数据并配置绩效报表](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/verify-loyalty-data-and-configure-performance-reporting){target="_blank"} | 视频 | 了解如何在Experience Platform中验证忠诚度配置文件和事件数据，然后在忠诚度绩效设置中选择数据集并优先处理KPI。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [设置会员数据摄取：准备会员数据结构](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/prepare-loyalty-data-structures){target="_blank"} | 视频 | 了解如何在Experience Platform中设置接收忠诚度会员和事件数据所需的XDM架构和启用配置文件的数据集。 |
+| 2026年12月 | [!DNL Journey Optimizer] | [开始使用面向营销人员的Adobe Journey Optimizer Loyalty](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 课程 | 了解如何配置和启动AI个性化的忠诚度挑战，构建内容和历程，以及通过报告和忠诚度分析衡量挑战表现。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [用于生成内容的AI助手概述](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | 视频 | 了解用于内容生成的AI Assistant如何通过主动建议文本和图像的内容变体来帮助营销人员。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [构建历程的简介](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | 视频 | 了解在历程画布中构建历程的基础知识。 更新了当前界面。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [角色和用户界面](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | 视频 | 了解如何导航[!DNL Journey Optimizer]，了解四个关键用户角色，并查找与您的角色相关的工具和设置，包括组织、沙盒和权限如何塑造您的工作区。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [发布历程并了解历程状态](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/publish-a-journey){target="_blank"} | 视频 | 了解历程的不同状态以及发布的影响。 更新了当前界面。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [用例：受众资格](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-audience-qualification){target="_blank"} | 视频 | 了解受众资格历程的用例，如何使用受众资格构建历程，以及可以应用的最佳实践。 更新了推荐流受众。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [用例：业务事件](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-business-event){target="_blank"} | 视频 | 了解如何使用业务事件触发非人员相关事件的历程，以及如何使用事件数据进行个性化消息传递。 更新了当前界面。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [关键功能](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/key-capabilities){target="_blank"} | 视频 | 了解[!DNL Journey Optimizer]的主要功能，从客户数据和受众到历程、渠道、内容、决策和忠诚度，以及AI可在何处支持您的工作。 |
 
 #### 新的 [!DNL Journey Optimizer] 支持知识库{#kb-ajo}
 
@@ -940,7 +919,6 @@ Adobe Commerce 的新文章和现有文章的更新。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [发送电子邮件给Designer概述](https://experienceleague.adobe.com/zh-hans/docs/marketo-learn/tutorials/email-marketing/email-designer-overview){target="_blank"} | 视频 | 进一步了解Marketo Engage中的高级电子邮件Designer。 |
 | 2026 年 9 月 | [Sales Qualifier概述](https://experienceleague.adobe.com/zh-hans/docs/sales-qualifier/using/home){target="_blank"} | 视频 | 了解Sales Qualifier产品，包括其特性和功能。 |
 
 * [Marketo Engage教程](https://experienceleague.adobe.com/zh-hans/docs/marketo-learn/tutorials/overview){target="_blank"} — 浏览教程库并充分利用Marketo Engage。
@@ -967,7 +945,9 @@ Experience League 上的新 [!DNL Workfront] 教程和活动。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [路由器演练](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/fusion/universal-connectors-and-routing/routers-walkthrough.html?lang=zh-Hans){target="_blank"} | 视频 | 浏览Adobe Workfront Fusion中的路由器。 |
+| 2026年12月 | [与跨项目前置任务建立依赖关系](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=zh-Hans){target="_blank"} | 视频 | 了解如何使用甘特图、项目组合视图、任务视图和报告来遵循依赖关系，从而在[!DNL Workfront]中创建和跟踪跨项目前置任务。 |
+| 2026 年 11 月 | [使用基线、快照和自动报告的主项目跟踪](https://experienceleague.adobe.com/zh-hans/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/baselines-snapshots-and-automated-reports){target="_blank"} | 视频 | 了解跟踪[!DNL Workfront]中历史任务数据的三种方法：基线、快照和自动任务报告电子邮件。 |
+| 2026 年 11 月 | [主持续时间类型和任务约束](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-and-manage-duration-types-and-task-constraints.html?lang=zh-Hans){target="_blank"} | 视频 | 了解持续时间类型和任务限制，以及如何在项目中正确设置它们。 |
 
 <!--
 #### New [!DNL Workfront] support knowledge base
@@ -994,10 +974,6 @@ New articles and updates to existing articles for [!DNL Workfront].
 
 GenStudio for Performance Marketing 视频教程。
 
-| 发布日期 | 名称 | 类型 | 描述 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026 年 7 月 | [GenStudio Figma集成演示](https://experienceleague.adobe.com/zh-hans/docs/genstudio-for-performance-marketing/user-guide/integrations/figma-plugin#convert-figma-frames-to-photoshop){target="_blank"} | 视频 | 观看GenStudio for Performance Marketing中Figma集成的演示，包括如何将Figma帧转换为Photoshop。 |
-
 **GenStudio for Performance Marketing 资源**
 
 * [GenStudio for Performance Marketing](https://experienceleague.adobe.com/zh-hans/browse/genstudio-for-performance-marketing){target="_blank"}（全自助）
@@ -1016,9 +992,7 @@ GenStudio for Performance Marketing 视频教程。
 
 | 发布日期 | 应用程序 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | Acrobat | [创建播客](https://experienceleague.adobe.com/zh-hans/docs/document-cloud-learn/acrobat-learning/get-started/ai/podcast){target="_blank"} | 视频 | 了解如何从Acrobat Studio中的文档创建AI生成的播客，然后随着内容的更改对其进行自定义和更新。 |
-| 2026 年 10 月 | Acrobat Analyzer | [构造：查找分包中的利润风险](https://experienceleague.adobe.com/zh-hans/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/identify-margin-erosion){target="_blank"} | 视频 | 了解建筑和项目团队如何使用Acrobat Studio中的Analyser在影响利润率之前查找未完成的更改单、过期的RFI以及分包合同保护中的漏洞。 |
-| 2026 年 10 月 | Acrobat Analyzer | [信息安全审核：识别供应商风险](https://experienceleague.adobe.com/zh-hans/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/vendor-risk){target="_blank"} | 视频 | 了解Acrobat Studio中的Analyzer如何主动识别供应商合同中的信息安全风险。 |
+| 2026 年 11 月 | Acrobat Sign | [发送前编辑文档和模板](https://experienceleague.adobe.com/zh-hans/docs/document-cloud-learn/sign-learning-hub/getting-started/getting-started-sending/edit){target="_blank"} | 视频 | 了解如何直接在Acrobat Sign中更新文档内容、替换图像以及进行模板更正。 |
 
 要浏览 [!DNL Document Cloud] 教程，请参阅：
 
@@ -1035,14 +1009,11 @@ Adobe基于节点的创意自动化工具[!DNL Firefly Graph]的新教程。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [填补剪裁中的空白：B卷、音频和过早结束的剪辑](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/fill-gaps){target="_blank"} | 视频 | 了解如何使用Premiere中的“创成扩展”，从已有的剪辑生成额外的素材，以便能够精确地根据需要进行剪切。 |
-| 2026 年 10 月 | [几分钟内即可形成无缝矢量模式，而不是几小时](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/seamless-vector){target="_blank"} | 视频 | 了解如何使用生成模式在Illustrator中构建无缝品牌模式，添加您自己的徽标图标，扩展重复范围，以及使用创新型重新着色来构建三种颜色。 |
-| 2026 年 10 月 | [将平面矢量图转换为任意角度而不重新绘制](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/turn-flat-vector-art){target="_blank"} | 视频 | 了解如何使用文本到图案来探索选项、将您自己的品牌图案添加到重复项、为不同应用程序调整图案大小以及从一种可编辑设计构建三种颜色方式。 |
-| 2026 年 10 月 | [更快地完成粗略剪辑](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/rough-cut){target="_blank"} | 视频 | 了解如何在Premiere中使用基于文本的编辑和Media Intelligence从访谈和B滚中构建粗略剪辑，而无需翻阅每个剪辑。 |
-| 2026 年 10 月 | [生成预设，以便在拍摄过程中保持颜色一致](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/build-presets){target="_blank"} | 视频 | 了解如何在Lightroom中构建颜色预设，然后在Firefly中通过批量操作将该颜色级别应用于一批图像。 |
-| 2026 年 10 月 | 午餐前[20条路线，从一则简讯开始](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/one-brief){target="_blank"} | 视频 | 了解如何使用Firefly展示板将创意简报转换为视觉方向共享展示板，然后进一步编辑为两三个值得辩护的展示板。 |
-| 2026 年 10 月 | [从简介到情节提要：在生产之前探索视频方向](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/brief-to-storyboard){target="_blank"} | 视频 | 了解如何在Firefly展示板上将简介和几个参考转换为情节提要帧、生成短动画测试并并排比较两个方向。 |
-| 2026 年 10 月 | [加快润饰速度并保持原始像素](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/retouch-faster){target="_blank"} | 视频 | 了解如何在Photoshop中使用“协调”为产品照片添加自然阴影，同时保持原始像素完好无损。 |
+| 2026 年 11 月 | [将矢量图移至InDesign布局中并将其打包以进行切换](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/vector-to-layout){target="_blank"} | 视频 | 了解如何在InDesign中使用AI助手检查打印布局中是否有出血、溢流文本以及缺少的字体或链接，然后在Preflight中验证并打包所有移交内容。 |
+| 2026 年 11 月 | [使用生成工具清理和调整图像](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/adapt){target="_blank"} | 视频 | 了解如何使用生成性扩展、生成填充和图层蒙版在Photoshop中扩展场景、调整背景以及将编辑内容与原始图像混合。 |
+| 2026 年 11 月 | [拉取对话框、气氛和噪音](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/pull-noise){target="_blank"} | 视频 | 了解如何使用Premiere Essential Sound面板中的AI增强工具拯救有风的访谈音频，使声音向前移动并减少背景噪音。 |
+| 2026 年 11 月 | [从草图到清洁、可编辑的矢量](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/sketch-to-clean){target="_blank"} | 视频 | 了解如何在Illustrator中使用“从概念到矢量”将粗略的草图转换为可编辑的矢量图稿，然后对其进行优化，并使用“创成性重新着色”探索颜色选项。 |
+| 2026 年 11 月 | [跨镜头匹配颜色，不需要色轮](https://experienceleague.adobe.com/zh-hans/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/match-color){target="_blank"} | 视频 | 了解如何通过在Premiere中使用“颜色”模式平衡一个镜头、将等级复制到类似剪辑并微调特定颜色，使不同亮度的镜头看起来像属于同一个编辑。 |
 
 ### [!DNL Adobe Brand Concierge]视频和支持文章 {#tutorials-brand-concierge}
 
@@ -1054,16 +1025,9 @@ Adobe基于节点的创意自动化工具[!DNL Firefly Graph]的新教程。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
+| 2026 年 11 月 | [配置Live Chat和会议预订](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-live-chat-and-meeting-booking){target="_blank"} | 视频 | 了解如何在[!DNL Brand Concierge]中通过Live Chat和Meeting Booking配置销售移交功能，包括路由类型以及移交销售技能。 |
 | 2026 年 11 月 | [在Marketo中使用Brand Concierge活动](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/live-chat-and-meeting-booking/use-brand-concierge-activities-in-marketo){target="_blank"} | 教程 | 了解Brand Concierge如何将潜在客户详细信息和参与活动发送到Marketo，以及如何在智能营销活动中使用它们。 |
 | 2026 年 11 月 | [配置实时聊天和会议的可用性和路由](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-availability-and-routing-for-live-chat-and-meetings){target="_blank"} | 教程 | 了解代表如何设置其可用性，以及管理员如何为Brand Concierge Live Chat和Meeting Booking创建路由规则。 |
-| 2026 年 10 月 | [Live Chat和会议预订：端到端体验](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/live-chat-and-meeting-booking/live-chat-and-meeting-booking-end-to-end-experience){target="_blank"} | 教程 | 了解Brand Concierge如何通过Live Chat或Meeting Booking将网站访客与代表连接起来。 |
-| 2026 年 10 月 | [使用查询服务和终端导出对话](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/getting-started/exporting-conversations-using-query-service-and-terminal){target="_blank"} | 教程 | 了解如何使用Brand Concierge查询服务和终端保存和导出Experience Platform对话。 |
-| 2026 年 10 月 | [使用Adobe CX Enterprise Coworker导出对话](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/getting-started/exporting-conversations-using-adobe-cx-enterprise-coworker){target="_blank"} | 教程 | 了解如何使用Brand Concierge查询服务和同事保存和导出Experience Platform对话。 |
-| 2026 年 10 月 | [多语言功能](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/getting-started/multilingual-capabilities){target="_blank"} | 教程 | 了解Brand Concierge如何让您为每个礼宾实例选择响应语言，这样即使知识源使用其他语言，对话也会本地化。 |
-| 2026 年 10 月 | [测量质量并设置护栏](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/go-live-guide/measuring-quality-and-setting-guardrails){target="_blank"} | 教程 | 了解如何构建一组黄金的示例问题和理想答案，并为敏感主题定义护栏，以在启动之前衡量和验证Brand Concierge的质量。 |
-| 2026 年 10 月 | [与Marketo集成](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/getting-started/integration-with-marketo){target="_blank"} | 教程 | 了解Brand Concierge如何与Marketo Engage集成，以便通过Concierge对话捕获的潜在客户作为可在Smart Campaigns中使用的本机活动自动流入Marketo。 |
-| 2026 年 10 月 | [技术设置和可选功能](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/go-live-guide/technical-setup-and-optional-features){target="_blank"} | 教程 | 了解部署Brand Concierge所需的技术设置（标签管理、页面定位、AEP沙盒和数据流）以及会议预订、实时聊天和Marketo集成等可选功能。 |
-| 2026 年 10 月 | [您的上线前核对清单和转出计划](https://experienceleague.adobe.com/zh-hans/docs/brand-concierge/content/go-live-guide/your-pre-go-live-checklist-and-rollout-plan){target="_blank"} | 教程 | 浏览Brand Concierge的上线前核对清单，了解如何从内部测试到完全流量逐步推出，同时在此过程中监控质量。 |
 
 ### [!DNL Adobe Brand Visibility] （以前为[!DNL Adobe LLM Optimizer]）视频和支持文章 {#tutorials-llm-optimizer}
 
@@ -1075,32 +1039,7 @@ Adobe基于节点的创意自动化工具[!DNL Firefly Graph]的新教程。
 
 | 发布日期 | 名称 | 类型 | 描述 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [什么是Google首选源？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/news-and-insights/what-are-google-preferred-sources){target="_blank"} | 视频 | 了解Google的首选源功能的功能、它为什么增长迅速，以及如何通过两行HTML添加它。 |
-| 2026 年 10 月 | [什么是WebMCP？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/news-and-insights/what-is-webmcp){target="_blank"} | 视频 | 了解WebMCP如何让网页公开AI代理可以直接调用的工具、它与MCP有何不同以及在何处开始。 |
-| 2026 年 10 月 | [Impact Measurement Engine如何工作？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work){target="_blank"} | 视频 | Adobe Brand Visibility中的影响测量引擎可测量优化之前和之后的AI可见性，并自动构建之前和之后报表。 |
-| 2026 年 10 月 | [是否必须优化整个网站？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/do-you-have-to-optimize-your-entire-website){target="_blank"} | 视频 | 了解Adobe Brand Visibility如何让您选择要优化的页面、代理其余的页面而不更改，以及随时回滚。 |
-| 2026 年 10 月 | 2026年5月从ChatGPT增加[引荐流量](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/referral-traffic-increase-from-chatgpt-in-may-2026){target="_blank"} | 视频 | 了解ChatGPT现在如何将品牌提及超链接，推动引荐流量增长约60%，并将其从品牌渠道重新转变为流量渠道。 |
-| 2026 年 10 月 | [AI助理如何决定何时使用外部源以及什么是引用？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/how-do-ai-assistants-decide-when-to-use-outside-sources-and-what-are-citations){target="_blank"} | 视频 | 了解AI助理如何在从训练数据中回答和检索实时源之间做出选择，以及引文的真实含义，包括为什么某些引文会出现幻觉。 |
-| 2026 年 10 月 | [如何编写提示，为您提供可靠的可重复的GEO分析](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/how-do-you-write-prompts-that-give-you-reliable-repeatable-geo-insights){target="_blank"} | 视频 | 学习将GEO提示视为现实、具体且可重复的测试案例，并对它们进行版本更改以获取稳定、可靠的AI可见性见解。 |
-| 2026 年 10 月 | [在GEO中还无法测量的内容以及测量将如何随着时间的推移而改进](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/what-we-cant-measure-well-yet-in-geo-and-how-measurement-will-improve-over-time){target="_blank"} | 视频 | GEO测量比较困难，因为AI具有不确定性，并且因地区和个性化而异。 看看今天很难衡量什么，以及它正在如何改进。 |
-| 2026 年 10 月 | [哪些技术基础知识可帮助LLM正确抓取和解读您的网站？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/what-technical-basics-help-llms-crawl-and-interpret-your-website-correctly){target="_blank"} | 视频 | 了解可让LLM抓取您的网站的技术基础知识，从robots.txt和CDN机器人规则到客户端渲染，让您的内容保持可见性和可编辑性。 |
-| 2026 年 10 月 | [什么是代理流量，它如何为优化决策提供信息？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/what-is-agentic-traffic-and-how-can-it-inform-optimization-decisions){target="_blank"} | 视频 | 代理流量正在与您的网站进行AI交互。 了解监控点击量、成功率和内容可见度如何指导您的优化决策。 |
-| 2026 年 10 月 | [添加AI友好页面摘要隐藏吗？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/is-adding-ai-friendly-page-summaries-cloaking){target="_blank"} | 视频 | 了解为什么为代理添加对AI友好的摘要不会遮蔽，因为Edge中的优化会重新组织页面上已有的内容。 |
-| 2026 年 10 月 | [LLM的工作方式：营销人员指南](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/how-llms-work-a-marketers-guide){target="_blank"} | 视频 | 了解RAG中有多少语言模型可以预测、学习和检索资源，以及为什么引用是GEO新的可见性。 |
-| 2026 年 10 月 | [在AI答案中被提及和被引用之间有何区别？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/what-is-the-difference-between-being-mentioned-and-being-cited-in-an-ai-answer){target="_blank"} | 视频 | 提及内容会在文本中命名您的品牌；引文会将您的页面链接为源。 了解为何引文来自检索并且是更强的可见性信号。 |
-| 2026 年 10 月 | [为什么情绪在AI答案中很重要？情绪分析会漏掉哪些内容？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/brand-presence/why-does-sentiment-matter-in-ai-answers-and-what-can-sentiment-analysis-miss){target="_blank"} | 视频 | 情绪决定了AI如何诠释你的品牌，但分析可能会误读讽刺和行业术语。 了解上下文在跟踪它时为什么很重要。 |
-| 2026 年 10 月 | [如何监视AI品牌响应中的区域差异](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/brand-presence/how-to-monitor-regional-differences-in-ai-brand-responses){target="_blank"} | 视频 | 人工智能答案因地区而异。 了解为什么将位置写入提示本身会使品牌监控反映客户实际看到的内容。 |
-| 2026 年 10 月 | [Bing网站管理员工具人工智能性能报表](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/bing-webmaster-tools-ai-performance-report){target="_blank"} | 视频 | 探索Microsoft的Bing网站管理员工具AI性能报表 — 它如何跟踪AI答案中的引用以及它对于GEO可见性的含义。 |
-| 2026 年 10 月 | [LLMs.txt：它是否相关？ （2026年6月）](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/llmstxt-is-it-relevant-june-2026){target="_blank"} | 视频 | 一项对近5000个AEM网站的审计表明，LLMs.txt的采用率很小，引用率也微不足道，但谷歌现在能读懂它，因此创建这种网站就是廉价保险。 |
-| 2026 年 10 月 | [为什么应定期监视AI助理对您的品牌或主题的评价？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/brand-presence/why-should-you-regularly-monitor-what-ai-assistants-say-about-your-brand-or-topic){target="_blank"} | 视频 | AI答案会随着模型和Web更新而快速变化。 定期监控是品牌叙事的质量保证，可及早发现错误和丢失的引用。 |
-| 2026 年 10 月 | [大型语言模型如何决定其响应中要包含哪些引文？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/how-do-large-language-models-llms-decide-which-citations-to-include-in-their-responses){target="_blank"} | 视频 | LLM关注许多子查询并引用在所有子查询中排名靠前的源，因此深入的话题报道和SEO仍然驱动着哪些品牌被引用。 |
-| 2026 年 10 月 | [如何改进AI助理对您的产品或服务的评价？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/brand-presence/what-can-you-do-to-improve-what-ai-assistants-say-about-your-products-or-services){target="_blank"} | 视频 | 通过使您的网站成为最清晰、最一致的来源，并调整AI提到的有关您品牌的第三方来源，改进AI对您的评价。 |
-| 2026 年 10 月 | [为什么将提示映射到角色，以及如何为不同的受众定制提示？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/foundations/why-map-prompts-to-personas-and-how-do-you-tailor-prompts-to-different-audiences){target="_blank"} | 视频 | 将提示映射到真实角色可显示内容在何处获胜或失败，因为在整个受众中平均可见性会隐藏您在AI答案中的真实立场。 |
-| 2026 年 10 月 | [提高低代理流量域的品牌权限](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/brand-presence/increasing-brand-authority-for-low-agentic-traffic-domains){target="_blank"} | 视频 | 构建可提升搜索排名和AI引用次数的链接、提及次数和声誉，然后使用Adobe Brand Visibility对其进行测量，即使在AI流量较低时也是如此。 |
-| 2026 年 10 月 | [什么是Edge优化？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge){target="_blank"} | 视频 | Edge中的优化位于您的CDN中，并且为人工智能机器人提供预呈现的HTML，以便它们能够看到隐藏在客户端JavaScript后面的内容，而不会对用户产生任何影响。 |
-| 2026 年 10 月 | [什么是可见度分数，应该使用什么指标来衡量AI可见性？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/what-is-visibility-score-and-what-metrics-should-you-use-to-measure-ai-visibility){target="_blank"} | 视频 | 可见度分数汇总提及次数、引用次数、位置和情绪。 了解它衡量的指标以及与其配对的量度，以使AI可见性可操作。 |
-| 2026 年 10 月 | [AI机器人遮盖的预呈现内容是否为？](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/is-pre-rendering-content-for-ai-bots-cloaking){target="_blank"} | 视频 | 预渲染不会掩盖。 它只是让AI代理能够查看人类看到的相同内容，从而匹配Google关于JavaScript渲染的指导。 |
-| 2026 年 10 月 | [Google现在通过AI概述回答您的品牌名称](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/news-and-insights/google-now-answers-your-brand-name-with-an-ai-overview){target="_blank"} | 视频 | Google现在为大多数品牌名称搜索显示AI概述。 了解您的品牌发生了哪些变化（从引文到搜索控制台展示次数），以及要观看哪些变化。 |
+| 2026 年 11 月 | [Adobe Brand Visibility的新增功能](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility/using/essentials/whats-new){target="_blank"} | 视频 | 查看LLM Optimizer演变为[!DNL Brand Visibility]的新增功能：新的AI可见性见解、更智能的提示策略和更清晰的品牌量度。 |
 
 ### 客户数据管理 - 意见 {#tutorials-voices}
 
