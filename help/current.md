@@ -6,16 +6,16 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: a1ef486f50b814ad09b2c76165c29b67db1857b0
+source-git-commit: f97d5a0af76b585a9430cdd9c3edda684072258b
 workflow-type: tm+mt
-source-wordcount: '40209'
+source-wordcount: '40224'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央发行说明 — 2026年12月 {#top}
 
 此页面可帮助您查找最新信息：
 
-* [发行说明](#application-release-notes) — 所有[!DNL CX Enterprise]应用程序的汇总（更新日期： **2026年12月12日**）
+* [发行说明](#application-release-notes) — 所有[!DNL CX Enterprise]应用程序的汇总（更新日期： **2026年12月14日**）
 * 按应用程序[最新视频和支持文章](#articles)
 
 要查找并注册活动，请访问[Experience League活动](https://experienceleague.adobe.com/zh-hans/events)。
@@ -30,14 +30,14 @@ ht-degree: 10%
 
 **重要信息：**&#x200B;此表不是发行信息的完整来源。 有些应用程序每周发布一次。 请经常查看每个应用程序的发行说明页面，以了解完整的发行详细信息。
 
-上次更新：**2026年12月12日**
+上次更新：**2026年12月14日**
 
 | 发行日期 | 应用程序 | 发行说明 URL | 新增功能 |
 | ------------- | ------------- | ------------- | ------------- |
 | 2026年12月10 | **[!DNL CX Enterprise Coworker]** | [[!DNL CX Enterprise Coworker] 发行说明](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>**[管理积分](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/administration/manage-credits)：**&#x200B;管理员可以查看已签约、可用和已用积分，监控组织和个人使用情况，并设置每月信用额度（12月10日）</li><li>**全球就绪性：**&#x200B;使用支持语言的Co-worker并将文本和富文本本地化以用于目标市场（12月7日）</li><li>**[!DNL Coworker Chat]：**&#x200B;功能增强和修复，列在[!DNL Experience Platform]发行说明中</li></li></ul> |
-| 2026年12月11日 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 发行说明](https://experienceleague.adobe.com/zh-hans/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2：** [可操作的优先级](https://experienceleague.adobe.com/zh-hans/docs/target/using/activities/actionable-priorities)：集中帐户决策、实时测试操作、高流量位置、未使用的个性化功能和未使用的受众（12月11日）</li><li>**26.12.2：** AI Insights活动状态横幅显示符合条件的手动A/B活动的测试、建议和警告状态（12月11日）</li><li>**26.12.2：**&#x200B;已改进推荐信息源上传诊断，包括测试连接、失败项目原因、上传历史记录和[!DNL Coworker]帮助（12月11日）</li><li>**26.12.1：**&#x200B;询问“受众”库中每个受众的[!DNL Coworker]菜单以及“选件”库中的每个代码选件</li><li>**26.11.1：** “活动”列表中的[!DNL Coworker]入口点：查看我的实时测试按钮和每个活动的“询问” [!DNL Coworker]菜单</li></ul>[教程和支持文章](#tutorials-target) |
+| 2026年12月11日 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 发行说明](https://experienceleague.adobe.com/zh-hans/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2：** [可操作的优先级](https://experienceleague.adobe.com/zh-hans/docs/target/using/activities/actionable-priorities)：集中帐户决策、实时测试操作、高流量位置、未使用的个性化功能和未使用的受众（12月11日）</li><li>**26.12.2：** AI Insights活动状态横幅显示符合条件的手动A/B活动的测试、建议和警告状态（12月11日）</li><li>**26.12.2：**&#x200B;已改进推荐信息源上传诊断，包括测试连接、失败项目原因、上传历史记录和[!DNL Coworker]帮助（12月11日）</li><li>**26.12.2：**&#x200B;自动化区段报表的侧面板中重叠的固定区段详细信息（12月11日）</li><li>**26.12.1：**&#x200B;询问“受众”库中每个受众的[!DNL Coworker]菜单以及“选件”库中的每个代码选件</li><li>**26.11.1：** “活动”列表中的[!DNL Coworker]入口点：查看我的实时测试按钮和每个活动的“询问” [!DNL Coworker]菜单</li></ul>[教程和支持文章](#tutorials-target) |
 | 2026年12月8日 | **[!DNL Adobe Commerce]as a Cloud Service** | [Adobe Commerce as a Cloud Service发行说明](https://experienceleague.adobe.com/zh-hans/docs/commerce/cloud-service/release-notes){target="_blank"} | <ul><li>**12月版#2：**&#x200B;将PDF文件附加到自定义电子邮件，取消所选订单项目，在Webhook中识别未保存的购物车项目，标记运费不可用，在线退款处理外付款，检索用于创建管理员订单的比较产品，设置优惠券到期日，并查看订单编辑链总计（12月8日；Sandbox，12月8日生产）</li><li>**自定义电子邮件副本：** `POST /V1/custom-email/send`接受可选的`ccEmails`和`bccEmails`数组（12月2日）</li><li>**库存源提名：**&#x200B;读取和设置购物车项目提名源的REST端点，以及源和库存可用性端点（12月2日）</li><li>**购物车项目定价和折扣：** `reset_custom_price`删除自定义价格；设置为`false`的`apply_discounts`从购物车价格规则中排除项目（12月2日）</li><li>客户希望列表端点；发送到`collect_taxes` webhook的自定义费用；在Admin中重新设计、可搜索的活动和Webhook列表（12月2日）</li><li>通过GraphQL可读取和创建产品审核（默认情况下处于禁用状态）；用于贷项通知单过滤、订单和退货(RMA)的自定义属性（11月18日）</li></ul>[教程和支持文章](#tutorials-commerce) |
-| 2026年12月7日 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 发行活动](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**分析页面：** Webhook队列和数据存储构件（12月7日当周）</li><li>**分析页面：**&#x200B;按连接器的操作和按团队小组件的操作（11月30日）</li><li>**监视记录模块：**&#x200B;仅更新记录以及新的和更新的记录选项；数据结构UI V3；Power BI的应用程序API连接（11月30日）</li><li>可自定义的团队角色；[!DNL Workfront Fusion]连接器中的新Watch记录模块； Adobe Firefly Creative Production MCP连接器（11月23日）</li><li>组织的MCP首选项；[!DNL CX Enterprise Coworker]模块获得“确认所有工具操作”选项和Workfront实例字段（11月23日）</li></ul>[教程和支持文章](#tutorials-workfront) |
+| 2026 年 12 月 7 日 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 发行活动](https://experienceleague.adobe.com/zh-hans/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**分析页面：** Webhook队列和数据存储构件（12月7日当周）</li><li>**分析页面：**&#x200B;按连接器的操作和按团队小组件的操作（11月30日）</li><li>**监视记录模块：**&#x200B;仅更新记录以及新的和更新的记录选项；数据结构UI V3；Power BI的应用程序API连接（11月30日）</li><li>可自定义的团队角色；[!DNL Workfront Fusion]连接器中的新Watch记录模块； Adobe Firefly Creative Production MCP连接器（11月23日）</li><li>组织的MCP首选项；[!DNL CX Enterprise Coworker]模块获得“确认所有工具操作”选项和Workfront实例字段（11月23日）</li></ul>[教程和支持文章](#tutorials-workfront) |
 | 2026年12月4日 | 团队&#x200B;**的**&#x200B;[!DNL CX Enterprise Coworker] | [团队同事发行说明](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/coworker-for-teams/release-notes){target="_blank"} | <ul><li>**子域设置：**&#x200B;子域状态和指导更清晰、可查阅的DNS记录、从验证的子域中选择发件人、可排序的子域和发件人表，以及本地化的子域限制和重复设置错误</li><li>**管理：**&#x200B;调整试用管理列的大小、一致的电子邮件编辑和管理标签、自定义说明的Enter键提交，以及在添加第一个隐藏的联系人后恢复键盘焦点</li><li>**电子邮件编辑：**&#x200B;建议在调整面板大小、电子邮件部分平滑滚动、响应描述更清晰、意大利语模板标题更正确时仍可访问</li><li>**品牌管理：**&#x200B;在替换徽标时保留徽标使用准则，显示可操作的替换和徽标错误，并为无法访问到的品牌网站提供指导</li><li>**聊天和技能：**&#x200B;发送附加文件而不添加消息；技能保存错误保持可见且不会丢失草稿</li></ul> |
 | 2026年12月3日 | **[!DNL Adobe Experience Manager]&#x200B;[!DNL Cloud Manager]** | [Experience Manager Cloud Manager 发行说明](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-manager/content/release-notes/current){target="_blank"} | <ul><li>**2026.12.0：**&#x200B;计划生产部署可以再次停止；将为任何结果页面打开管道执行详细信息；大型Git推送代理成功；显示令牌名称验证错误（12月3日）</li><li>**2026.11.0：**&#x200B;用于AMS程序的Web层管道，与全栈部署分开部署Dispatcher和Web层配置</li><li>**2026.11.0：**&#x200B;代码质量(SonarQube)扫描在大项目上不再失败</li><li>**2026.11.0：**&#x200B;网站使用CSV导出显示正确的月份标签；重用访问令牌名称不再覆盖现有令牌</li><li>通过智能构建模块级缓存提高了构建性能</li></ul>[教程和支持文章](#tutorials-aem) |
 | 2026年12月2日（2027年1季度） | **[!DNL Adobe Workfront]** | [Adobe Workfront 产品发布](https://experienceleague.adobe.com/zh-hans/docs/workfront/using/product-announcements/product-releases/product-releases){target="_blank"} | <ul><li>公式常量；委托统一文档审批；用户的生效日期工作角色（12月2日至3日预览）</li><li>[!DNL Workfront Planning]的构思空间（开放Beta版，仅限Planning客户）；引入协调员预建AI协作器（11月12日预览）</li><li>新的AI Collaborator类型项目协调员，用于监视项目状态并发送每日或每周更新（10月29日预览）</li><li>[!DNL CX Enterprise Coworker]取代AI助手作为在[!DNL Workfront]和连接的Adobe系统中工作的对话界面（从10月22日起分阶段推出）</li><li>将多个文档分组到一个审批工作流中</li></ul>[教程和支持文章](#tutorials-workfront) |
